@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#0B111A" />
+  <rect x="44" y="44" width="424" height="424" rx="72" fill="#111926" stroke="#1E293B" stroke-width="6" />
+  <!-- Tactical Grid Lines -->
+  <path d="M150 96V416M256 96V416M362 96V416M96 150H416M96 256H416M96 362H416" stroke="#1E293B" stroke-width="4" />
+  <!-- Guard Vision Cone -->
+  <path d="M256 256L402 152A178 178 0 0 1 402 360Z" fill="#F59E0B" fill-opacity="0.24" stroke="#F59E0B" stroke-width="4" stroke-linejoin="round" />
+  <!-- Stealth Cover Node -->
+  <rect x="132" y="132" width="60" height="60" rx="12" fill="#0EA5E9" fill-opacity="0.25" stroke="#38BDF8" stroke-width="6" />
+  <!-- Player Node -->
+  <circle cx="256" cy="256" r="34" fill="#10B981" />
+  <circle cx="256" cy="256" r="54" stroke="#10B981" stroke-opacity="0.45" stroke-width="6" />
+</svg>

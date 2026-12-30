@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Chakra Petch', system-ui, sans-serif;
+    --font-sans: 'Barlow', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+
+  html, body {
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html.game-lock-scroll,
+  body.game-lock-scroll {
+    overflow: hidden !important;
+    overscroll-behavior: none !important;
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    touch-action: none !important;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    letter-spacing: 0.01em;
+    background-color: #131517;
+    color: #EAE6DF;
+    margin: 0;
+  }
+
+  .facility-surface {
+    background-color: #0E1012;
+    background-image:
+      radial-gradient(ellipse 65% 60% at 18% 22%, rgba(120, 92, 68, 0.24), transparent 58%),
+      radial-gradient(ellipse 68% 62% at 86% 18%, rgba(62, 92, 108, 0.24), transparent 56%),
+      radial-gradient(ellipse 90% 70% at 50% 100%, rgba(18, 22, 26, 0.65), transparent 62%);
+  }
+
+  button, input, select, textarea {
+    font-family: inherit;
+    touch-action: manipulation;
+  }
+
+  .touch-none {
+    touch-action: none;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.025em;
+    text-wrap: balance;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
